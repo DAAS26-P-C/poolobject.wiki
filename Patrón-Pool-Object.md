@@ -1,6 +1,6 @@
 El patrón Pool Object permite reutilizar objetos.
 
-**Se caracteriza por **
+**Se caracteriza por**
 - Reducir costes de creación
 - Mejora rendimiento
 - Controla número máximo de instancias
