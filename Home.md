@@ -14,7 +14,7 @@ El objetivo del proyecto es aplicar buenas prácticas de desarrollo software:
 
 - Trabajo colaborativo con Git 
 
-** Contenido**
+**Contenido**
 
 - [[Descripción del proyecto]]
 - [[Patrón Pool Object]]
