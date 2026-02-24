@@ -14,6 +14,14 @@ El objetivo del proyecto es aplicar buenas prácticas de desarrollo software:
 
 - Trabajo colaborativo con Git 
 
- 
+** Contenido**
+
+- [[Descripción del proyecto]]
+- [[Patrón Pool Object]]
+- [[Diseño de clases]]
+- [[Tests y cobertura]]
+- [[Integración continua]]
+- [[Trabajo colaborativo]]
+- [[Autores]]
 
 El sistema gestiona un pool de objetos reutilizables que pueden ser adquiridos y liberados por los clientes.
