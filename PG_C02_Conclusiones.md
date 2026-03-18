@@ -1,5 +1,23 @@
 ## Conclusiones SonarQube
 
+SonarQube es una herramienta de análisis estático de código ampliamente utilizada para evaluar la calidad del software de forma continua. Soporta más de 40 lenguajes de programación y se integra con plataformas como GitHub, GitLab, Bitbucket y Azure DevOps, estando disponible tanto en versión local como en la nube.
+
+
+
+Su principal fortaleza es la profundidad del análisis que ofrece, proporcionando más de 50 métricas relacionadas con bugs, vulnerabilidades, code smells, cobertura, duplicaciones y complejidad. Además, permite configurar reglas de calidad mediante Quality Profiles y establecer condiciones mediante Quality Gates, lo que facilita el control automático de la calidad del código. También ofrece diversos indicadores gráficos que permiten visualizar el estado y evolución del proyecto, así como exportación de resultados en formatos como XML y JSON.
+
+
+
+SonarQube destaca especialmente en el análisis de deuda técnica, ya que no solo la identifica, sino que también la cuantifica en términos de esfuerzo necesario para su corrección. Asimismo, permite gestionar los issues detectados, incluyendo la clasificación de falsos positivos y revisiones manuales.
+
+
+
+En cuanto a estándares, cubre de forma completa varias características del modelo ISO/IEC 25000, como mantenibilidad, seguridad y fiabilidad. Su versión Community es de código abierto bajo licencia LGPL v3, aunque también dispone de versiones comerciales con funcionalidades avanzadas.
+
+
+
+En resumen, SonarQube es una herramienta muy completa y potente para el análisis de calidad del código, especialmente adecuada para proyectos que requieren un control exhaustivo y detallado, siendo más avanzada que otras herramientas como Codacy en términos de profundidad y capacidad de configuración.
+
 
 
 ## Conclusiones CodeScene
