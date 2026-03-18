@@ -1,5 +1,11 @@
 
 
+Enlace a videos de las herramientas: https://universidaddeburgos-my.sharepoint.com/:f:/g/personal/cmz1002\_alu\_ubu\_es/IgAtvHxyI2Q8TqtMmx52GEWdAUbMZmjhrsJEsEVz1Ykuxlo?e=5y6Y06
+
+
+
+
+
 ||Codacy|CodeScene|Code Climate (Qlty actualmente)|SonarQube|
 |-|-|-|-|-|
 |Lenguaje soportados|[> 40 lenguajes](https://docs.codacy.com/getting-started/supported-languages-and-tools/)|[>30 lenguajes](https://codescene.io/docs/usage/language-support.html)|[>10 lenguajes](https://docs.qlty.sh/languages)|[42 lenguajes](https://docs.sonarsource.com/sonarqube-cloud/advanced-setup/languages/overview)|
