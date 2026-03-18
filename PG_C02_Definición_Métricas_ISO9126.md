@@ -5,7 +5,7 @@
 |Propósito|¿Cuántos lenguajes de programación puede analizar la herramienta?|
 |Método de aplicación|Consultar la documentación oficial de la herramienta y ver los lenguajes soportados|
 |Medición fórmula|X = número de lenguajes soportados|
-|Interpretación|X >= 1. Cuanto mayor sea X  mayor versatilidad de la herramienta|
+|Interpretación|X >= 1. Cuanto mayor sea X --> mayor versatilidad de la herramienta|
 |Tipo escala|Absoluta|
 |Tipo medida|X = count|
 |Fuente de medición|Documentación oficial de la herramienta|
@@ -38,69 +38,69 @@
 
 
 
-|Nombre medida 4|Número de métricas de código |
+|Nombre medida 4|Número de métricas de código|
 |-|-|
-|Propósito|¿Cuántas métricas calcula la herramienta? |
-|Método de aplicación|Listar métricas disponibles |
-|Medición fórmula|X = número de métricas  |
-|Interpretación|Cuanto mayor sea la X --> Mejor la capacidad de análisis |
-|Tipo escala|Absoluta |
+|Propósito|¿Cuántas métricas calcula la herramienta?|
+|Método de aplicación|Listar métricas disponibles|
+|Medición fórmula|X = número de métricas|
+|Interpretación|Cuanto mayor sea la X --> Mejor la capacidad de análisis|
+|Tipo escala|Absoluta|
 |Tipo medida|X = count|
 |Fuente de medición|Documentación oficial de la herramienta|
 
 
 
-|Nombre medida 5|Cobertura ISO/IEC 25000 |
+|Nombre medida 5|Cobertura ISO/IEC 25000|
 |-|-|
-|Propósito|¿Cuántas características de calidad cubre la herramienta mediante métricas/medidas? |
-|Método de aplicación|Revisar las categorías de seguridad, mantenibilidad, etc. |
-|Medición fórmula|X = número de características soportadas mediante métricas automáticas |
-|Interpretación|Mayor X --> Mejor calidad  |
-|Tipo escala|Absoluta |
+|Propósito|¿Cuántas características de calidad cubre la herramienta mediante métricas/medidas?|
+|Método de aplicación|Revisar las categorías de seguridad, mantenibilidad, etc.|
+|Medición fórmula|X = número de características soportadas mediante métricas automáticas|
+|Interpretación|Mayor X --> Mejor calidad|
+|Tipo escala|Absoluta|
 |Tipo medida|X = count|
 |Fuente de medición|Documentación de la herramienta y un análisis|
 
 
 
-|Nombre medida 6|Configuración de reglas |
+|Nombre medida 6|Configuración de reglas|
 |-|-|
-|Propósito|¿Permite la herramienta personalización? |
-|Método de aplicación|Revisar si cada herramienta permite editar reglas |
+|Propósito|¿Permite la herramienta personalización?|
+|Método de aplicación|Revisar si cada herramienta permite editar reglas|
 |Medición fórmula|X = Si/No|
 |Interpretación|Si --> Mayor adaptabilidad|
 |Tipo escala|Nominal|
 |Tipo medida|Booleano|
 |Fuente de medición|Documentación oficial de cada herramienta|
 
-|Nombre medida 7||
+|Nombre medida 7|Exportación de resultados|
 |-|-|
-|Propósito||
-|Método de aplicación||
-|Medición fórmula||
-|Interpretación||
-|Tipo escala||
-|Tipo medida||
-|Fuente de medición||
+|Propósito|¿Permite exportar los resultados de los análisis en otros formatos?|
+|Método de aplicación|Revisar la documentación oficial para ver si hay funcionalidad de exportación o descarga|
+|Medición fórmula|X = Si/No|
+|Interpretación|Se espera que sea “Si”, con el que podemos exportar los resultados, generar informes.|
+|Tipo escala|Nominal|
+|Tipo medida|X = booleano|
+|Fuente de medición|Documentación oficial y la interfaz de la herramienta|
 
-|Nombre medida 8||
+|Nombre medida 8|Indicadores gráficos |
 |-|-|
-|Propósito||
-|Método de aplicación||
-|Medición fórmula||
-|Interpretación||
-|Tipo escala||
-|Tipo medida||
-|Fuente de medición||
+|Propósito|¿Cuántos indicadores gráficos de resultados se muestran o permiten generar?|
+|Método de aplicación|Visualizar la interfaz de cada herramienta y visualizar posibles gráficos|
+|Medición fórmula|X = nº de indicadores gráficos|
+|Interpretación|Mayor número de indicadores --> mejor comprensión del estado del proyecto|
+|Tipo escala|Absoluta|
+|Tipo medida|Count|
+|Fuente de medición|Interfaz de la herramienta|
 
-|Nombre medida 9||
+|Nombre medida 9|Análisis de deuda técnica|
 |-|-|
-|Propósito||
-|Método de aplicación||
-|Medición fórmula||
-|Interpretación||
-|Tipo escala||
-|Tipo medida||
-|Fuente de medición||
+|Propósito|¿Es capaz la herramienta de realizar un análisis de la deuda técnica del código|
+|Método de aplicación|Analizar si la herramienta muestra métricas como maintainability score,<br />technical debt ratio o issues acumulados|
+|Medición fórmula|X = Si /No|
+|Interpretación|Si --> Mejor control de la calidad|
+|Tipo escala|Nominal|
+|Tipo medida|Booleano|
+|Fuente de medición|Documentación de la herramienta|
 
 |Nombre medida 10||
 |-|-|
