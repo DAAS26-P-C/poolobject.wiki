@@ -82,7 +82,7 @@
 |Tipo medida|X = booleano|
 |Fuente de medición|Documentación oficial y la interfaz de la herramienta|
 
-|Nombre medida 8|Indicadores gráficos |
+|Nombre medida 8|Indicadores gráficos|
 |-|-|
 |Propósito|¿Cuántos indicadores gráficos de resultados se muestran o permiten generar?|
 |Método de aplicación|Visualizar la interfaz de cada herramienta y visualizar posibles gráficos|
@@ -104,7 +104,7 @@
 
 |Nombre medida 10|Gestión de Revisiones y Falsos Positivos|
 |-|-|
-|Propósito|¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación? |
+|Propósito|¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?|
 |Método de aplicación|Comprobar si permite marcar falsos positivos|
 |Medición fórmula|X = Si/No|
 |Interpretación|Si --> Mejora la precisión|
@@ -117,13 +117,7 @@
 |Propósito|¿Qué tipo de licencia tiene la aplicación?|
 |Método de aplicación|Consultar la licencia en el manual|
 |Medición fórmula|X = {Open Source, Commercial, Freemium}|
-|Interpretación|Depende de si es académico o una empresa 
-
-Open Source → mayor accesibilidad 
-
-Freemium → equilibrio funcionalidad/coste 
-
-Commercial → mayor soporte profesional|
+|Interpretación|Depende de si es académico o una empresa. <br />Open Source → mayor accesibilidad<br />Freemium → equilibrio funcionalidad/coste<br />Commercial → mayor soporte profesional|
 |Tipo escala|Nominal|
 |Tipo medida|Categórica|
 |Fuente de medición|Sitio web oficial|
