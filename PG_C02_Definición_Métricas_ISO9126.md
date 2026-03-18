@@ -102,25 +102,31 @@
 |Tipo medida|Booleano|
 |Fuente de medición|Documentación de la herramienta|
 
-|Nombre medida 10||
+|Nombre medida 10|Gestión de Revisiones y Falsos Positivos|
 |-|-|
-|Propósito||
-|Método de aplicación||
-|Medición fórmula||
-|Interpretación||
-|Tipo escala||
-|Tipo medida||
-|Fuente de medición||
+|Propósito|¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación? |
+|Método de aplicación|Comprobar si permite marcar falsos positivos|
+|Medición fórmula|X = Si/No|
+|Interpretación|Si --> Mejora la precisión|
+|Tipo escala|Nominal|
+|Tipo medida|Booleano|
+|Fuente de medición|Documentación de la herramienta|
 
-|Nombre medida 11||
+|Nombre medida 11|Licencia soportada|
 |-|-|
-|Propósito||
-|Método de aplicación||
-|Medición fórmula||
-|Interpretación||
-|Tipo escala||
-|Tipo medida||
-|Fuente de medición||
+|Propósito|¿Qué tipo de licencia tiene la aplicación?|
+|Método de aplicación|Consultar la licencia en el manual|
+|Medición fórmula|X = {Open Source, Commercial, Freemium}|
+|Interpretación|Depende de si es académico o una empresa 
+
+Open Source → mayor accesibilidad 
+
+Freemium → equilibrio funcionalidad/coste 
+
+Commercial → mayor soporte profesional|
+|Tipo escala|Nominal|
+|Tipo medida|Categórica|
+|Fuente de medición|Sitio web oficial|
 
 
 
