@@ -66,3 +66,9 @@ En resumen, Code Climate (Qlty) es una herramienta adecuada para proyectos que b
 
 ## Conclusión de general
 
+Tras evaluar las cuatro herramientas, queda claro que cada una ocupa un nicho diferente dentro del análisis de calidad del software. SonarQube es la opción más completa y potente, con soporte para más de 40 lenguajes, más de 50 métricas, cobertura amplia del estándar ISO/IEC 25000 y capacidades avanzadas de configuración mediante Quality Profiles y Quality Gates, siendo la más adecuada para entornos empresariales que requieren un control exhaustivo del código.
+
+CodeScene destaca por su enfoque único basado en el histórico de Git, siendo especialmente útil para priorizar la deuda técnica mediante Hotspots y Code Health, aunque no cubre seguridad ni detección de bugs por análisis estático. Codacy representa un punto intermedio: fácil de integrar y usar, con soporte para más de 40 lenguajes y cobertura parcial de métricas de mantenibilidad, seguridad y fiabilidad, aunque con menor profundidad que SonarQube. Por último, Code Climate (Qlty) es la opción más sencilla, adecuada para proyectos que buscan una integración rápida y un análisis básico de calidad, pero con las capacidades más limitadas del grupo.
+
+En resumen, la elección de una herramienta u otra dependerá del objetivo del equipo: si se prioriza seguridad y análisis profundo, SonarQube es la mejor opción; si el foco es la mantenibilidad y la deuda técnica, CodeScene es la más indicada; y si se busca simplicidad de integración, Codacy o Qlty son alternativas válidas.
+
