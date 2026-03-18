@@ -50,7 +50,17 @@ En resumen, Codacy es una herramienta adecuada para integrar control de calidad 
 
 
 
-## Conclusiones Code Climate
+## Conclusiones Code Climate (Qlty Actualmente)
+
+Code Climate, actualmente conocido como Qlty, es una herramienta de análisis estático de código orientada a mejorar la calidad del software mediante la detección de problemas de mantenibilidad y buenas prácticas. Soporta más de 10 lenguajes de programación y se integra principalmente con plataformas como GitHub y GitLab, estando disponible como servicio en la nube.
+
+Su principal ventaja es la simplicidad y facilidad de integración, proporcionando métricas relacionadas con la calidad del código como complejidad, duplicación y cobertura. Además, ofrece diversos indicadores gráficos que permiten visualizar el estado del proyecto y su evolución a lo largo del tiempo, así como exportación de resultados en formatos como HTML y JSON.
+
+Code Climate permite configurar reglas de análisis y gestionar los issues detectados, incluyendo la posibilidad de marcar falsos positivos. También ofrece funcionalidades relacionadas con la deuda técnica, ayudando a identificar problemas de mantenibilidad, aunque su análisis es menos detallado que el de herramientas más completas como SonarQube.
+
+En cuanto a estándares, cubre parcialmente el modelo ISO/IEC 25000, principalmente en aspectos de mantenibilidad y seguridad. Su modelo de licencia es freemium, combinando funcionalidades gratuitas con opciones de pago más avanzadas.
+
+En resumen, Code Climate (Qlty) es una herramienta adecuada para proyectos que buscan una integración sencilla y un análisis básico de calidad de código, aunque con menor profundidad y capacidad de configuración en comparación con herramientas como SonarQube.
 
 
 
