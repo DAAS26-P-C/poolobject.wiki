@@ -24,6 +24,10 @@ Spring PetClinic se encuentra entre los valores bajos del grupo en todas las mé
 
 
 
+MiniTask destaca por su simplicidad y claridad estructural, reflejada en valores bajos en prácticamente todas las métricas analizadas. Sus clases son pequeñas, con pocas responsabilidades y bajo acoplamiento, lo que favorece una alta cohesión y facilita enormemente su mantenimiento y comprensión. La complejidad de los métodos es mínima, lo que reduce el riesgo de errores y mejora la legibilidad del código. Sin embargo, esta simplicidad también implica una menor capacidad funcional en comparación con los otros sistemas. En conclusión, es un sistema muy bien diseñado desde el punto de vista de calidad interna, ideal para proyectos pequeños o como base para futuras ampliaciones.
+
+
+
 
 
 ## Conclusión de general convergencia
