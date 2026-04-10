@@ -10,6 +10,10 @@ Con el análisis de métricas para ProjectLibre podemos decir que es el sistema 
 
 
 
+GanttProject es un proecto intermedio tanto en tamaño como en complejidad. En comparación con ProjectLibre, presenta métricas más moderadas, lo que va a indicar una mejor distribución de responsabilidades y un diseño más equilibrado. Se puede observar, que alguna de las clases siguen teniendo complejidad considerable, los valores de cohesion son generalmente adecuados, lo que favorece la claridad estructural del sistema. En conclusion, GanttProject es claramente muy completo y funcional y logra un buen compromiso entre escalabilidad y calidad de diseño.
+
+
+
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 3
 
 
@@ -32,5 +36,15 @@ MiniTask destaca por su simplicidad y claridad estructural, reflejada en valores
 
 ## Conclusión de general convergencia
 
-Analizar los datos en común
+
+
+A partir del análisis conjunto de los cuatro proyectos, se observa una clara relación entre el tamaño del sistema (TLLOC) y la complejidad de sus métricas. Los proyectos de mayor tamaño, como ProjectLibre y GanttProject, presentan intervalos más amplios en métricas como WMC y RFC, lo que indica una mayor variabilidad en la complejidad de las clases y en las interacciones entre métodos. Por el contrario, los proyectos más pequeños, como Spring PetClinic y MiniTask, muestran valores significativamente más bajos, reflejando una estructura más simple y controlada.
+
+
+
+En cuanto a los valores recomendados proporcionados por SourceMeter, se observa que la mayoría de los proyectos se mantienen dentro de los umbrales establecidos para métricas como CBO, NLM y NLPM, lo que indica un nivel adecuado de acoplamiento y complejidad. Se puede decir que en proyectos más grandes aparecen casos que superan estos límites, especialmente en métricas relacionadas con la cohesión (LCOM5), dando lugar a problemas de diseño en algunas clases.
+
+
+
+En conjunto, todos los proyectos mantienen en general valores aceptables según los criterios de calidad, lo que quiere decir que, aunque existen diferencias en escala y complejidad, el diseño global de los sistemas analizados es adecuado.
 
