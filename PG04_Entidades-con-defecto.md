@@ -28,7 +28,7 @@ C6: Otras consultas aplicadas para la detección.
 |C1|C2|C3|C4|C5|C6|
 |-|-|-|-|-|-|
 |Clase demasiado grande (Large Class)|Clase|org.freeplane.view.swing.map.cloud.CloudView|Clase completa|Severity = 6, número de métodos elevado|Incode + PMD Rule: TooManyMethod (line 42)|
-|Clase demasiado grande (Large Class)|Clase|org.freeplane.core.utilTextUtils|Clase completa, a partir de la línea 20|Alto número de metodos utilitarios y baja cohesion La clase posee una gran cantidad de metodos, es considerado para su refactorización|Eclipse PMD|
+|Clase demasiado grande (Large Class)|Clase|org.freeplane.core.util.TextUtils|Clase completa, a partir de la línea 20|Alto número de metodos utilitarios y baja cohesion La clase posee una gran cantidad de metodos, es considerado para su refactorización|Eclipse PMD|
 |Clase demasiado larga (Large Class)|Clase|org.freeplane.plugin.script.ScriptEditor|Clase completa|Acumulación de responsabilidades (UI y lógica) y elevado número de métodos|Eclipse PMD + Inspeccion manual|
 
 
@@ -37,7 +37,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |C1|C2|C3|C4|C5|C6|
 |-|-|-|-|-|-|
-|Speculative Generality|Clase|org.freeplane.view.swing.map.NodeViewFactory|Clase completa|Presencia de abstracciones innecesarias que no aportan funcionalidad real|Inspección anual|
+|Speculative Generality|Clase|org.freeplane.view.swing.map.NodeViewFactory|Clase completa|Presencia de abstracciones innecesarias que no aportan funcionalidad real|Inspección Manual|
 |Speculative Generality|Clase|org.freeplane.core.extension.ExtensionController|Clase completa|Diseño excesivamente generalizado para posibles usos futuros no implementados|Inspección Manual|
 |Speculative Generality|Clase|org.freeplane.plugin.script.ScriptCondition|Clase completa|Código preparado para extensiones futuras sin uso claro actual|Inspección Manual|
 
@@ -49,7 +49,7 @@ C6: Otras consultas aplicadas para la detección.
 |-|-|-|-|-|-|
 |Magic Number|Método|org.freeplane.view.swing.map.MapView|Linea 2875 aproximadamente|Uso de valores literales en condiciones|Analisis de PMD (AvoidLiteralsInIfCondition)|
 |Magic Number|Método|org.freeplane.core.util.TextUtils|Lineas: 284,286 y 288|Uso de los valores literales en las condiciones (handle Unicode)|Análisis de PMD en Eclipse (AvoidLiteralsInIfCondition)|
-|Magic Number|Método|org.freeplane.plugin.script.ScriptEditor.java|Linea: 13|Uso de valores literales directamente en el código. Presenta una baja cohesión|InCode|
+|Magic Number|Método|org.freeplane.plugin.script.ScriptEditor|Linea: 13|Uso de valores literales directamente en el código.|Análisis de PMD en Eclipse (AvoidLiteralsInIfCondition)|
 
 
 
@@ -59,7 +59,7 @@ C6: Otras consultas aplicadas para la detección.
 |-|-|-|-|-|-|
 |Switch Statement|Método|org.freeplane.view.swing.features.menu.FilterMenuBuilder|Varias líneas|Uso de estructuras condicionales complejas que aumentan la complejidad ciclomática|PMD + inspección manual|
 |Switch Statement|Método|org.freeplane.core.util.MenuUtils|Varias líneas|Uso de múltiples condiciones que podrían reemplazarse por polimorfismo|PMD + Inspección manual|
-|Switch Statement|Método|org.freeplane.script.ScriptEditor|Varias líneas|Lógica condicional extensa que dificulta la extensibilidad del código|PMD + Inspección manual|
+|Switch Statement|Método|org.freeplane.plugin.script.ScriptEditor|Varias líneas|Lógica condicional extensa que dificulta la extensibilidad del código|PMD + Inspección manual|
 
 
 
@@ -68,7 +68,7 @@ C6: Otras consultas aplicadas para la detección.
 |C1|C2|C3|C4|C5|C6|
 |-|-|-|-|-|-|
 |Data Class|Clase|org.freeplane.view.swing.TextPainter|Empieza en la línea 32|Baja encapsulación  y acceso a muchos datos a través de métodos de acceso de getters/Setters|InCode + Análisis de PMD|
-|Data Class|Clase|org.freeplane.core.util.IndexPar|Líneas aproximadas: De la 52-87|NOA bajo, lo que implica baja encapsulación debido a alto número de atributos públicos y una alta cohesión|InCode + Análisis de PMD|
+|Data Class|Clase|org.freeplane.core.util.IndexPair|Líneas aproximadas: De la 52-87|NOA bajo, lo que implica baja encapsulación debido a alto número de atributos públicos y una alta cohesión. Uso intensivo de atributos con lógica limitada|InCode + Análisis de PMD|
 |Data Class|Clase|org.freeplane.plugin.scripts.addons.AddOnProperties|Lineas: 17-58|La clase presenta una baja encapsulación al centrarse en el almacenamiento de datos mediante atributos y métodos de acceso (getters/setters)|InCode + Análisis de PMD|
 
 
