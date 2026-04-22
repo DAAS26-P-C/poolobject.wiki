@@ -27,9 +27,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |C1|C2|C3|C4|C5|C6|
 |-|-|-|-|-|-|
-|||||||
-|||||||
-|||||||
+|Clase demasiado grande (Large Class) |Clase |org.freeplane.view.swing.map.cloud.CloudView |Clase completa  |Severity = 6, número de métodos elevado |Incode + PMD Rule: TooManyMethod (line 42) |
+|Clase demasiado grande (Large Class) |Clase |org.freeplane.core.utilTextUtils |Clase completa, a partir de la línea 20 |Alto número de metodos utilitarios y baja cohesion La clase posee una gran cantidad de metodos, es considerado para su refactorización |Eclipse PMD |
+|Clase demasiado larga (Large Class) |Clase |org.freeplane.plugin.script.ScriptEditor |Clase completa |Acumulación de responsabilidades (UI y lógica) y elevado número de métodos |Eclipse PMD + Inspeccion manual |
 |||||||
 |||||||
 |||||||
@@ -51,9 +51,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |C1|C2|C3|C4|C5|C6|
 |-|-|-|-|-|-|
-|Magic Number|Método|org.freeplane.view.swing.map.MapView|Linea 2875 aproximadamente|Uso de valores literales en condiciones |Analisis de PMD (AvoidLiteralsInIfCondition)|
+|Magic Number|Método|org.freeplane.view.swing.map.MapView|Linea 2875 aproximadamente|Uso de valores literales en condiciones|Analisis de PMD (AvoidLiteralsInIfCondition)|
 |Magic Number|Método|org.freeplane.core.util.TextUtils|Lineas: 284,286 y 288|Uso de los valores literales en las condiciones (handle Unicode)|Análisis de PMD en Eclipse (AvoidLiteralsInIfCondition)|
-|Magic Numbre|Método|org.freeplane.plugin.script.ScriptEditor.java|Linea: 13|Uso de valores literales directamente en el código. Presenta una baja cohesión |InCode |
+|Magic Numbre|Método|org.freeplane.plugin.script.ScriptEditor.java|Linea: 13|Uso de valores literales directamente en el código. Presenta una baja cohesión|InCode|
 
 
 
@@ -97,7 +97,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |C1|C2|C3|C4|C5|C6|
 |-|-|-|-|-|-|
-|Feature Envy |Método|org.freeplane.view.swing.features.time.mindmapmode.nodelist.NodeListWithReplacement.getNodeHoldersAt(int row)|Método completo |Alto acoplamiento y uso intensivo de datos externos|InCode + inspección manual|
+|Feature Envy|Método|org.freeplane.view.swing.features.time.mindmapmode.nodelist.NodeListWithReplacement.getNodeHoldersAt(int row)|Método completo|Alto acoplamiento y uso intensivo de datos externos|InCode + inspección manual|
 
 
 
