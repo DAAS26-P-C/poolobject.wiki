@@ -13,9 +13,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |C1|C2|C3|C4|C5|C6|
 |-|-|-|-|-|-|
-|Alta concentración de defectos|Subsistema|org.freeplane.view|Paquete completo|458 clases, 3302 métodos |InCode|
-|Complejidad Estructural|Subsistema|org.freeplane.core|Paquete completo |511 clases, 2844 métodos |InCode|
-|Problemas de diseño en extensiones|Subsistema|org.freeplane.plugins|Paquete completo|248 clases, 1753 métodos |InCode|
+|Alta concentración de defectos|Subsistema|org.freeplane.view|Paquete completo|458 clases, 3302 métodos|InCode|
+|Complejidad Estructural|Subsistema|org.freeplane.core|Paquete completo|511 clases, 2844 métodos|InCode|
+|Problemas de diseño en extensiones|Subsistema|org.freeplane.plugins|Paquete completo|248 clases, 1753 métodos|InCode|
 
 ### 
 
@@ -51,12 +51,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |C1|C2|C3|C4|C5|C6|
 |-|-|-|-|-|-|
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
+|Magic Number|Método|org.freeplane.view.swing.map.MapView|Linea 2875 aproximadamente|Uso de valores literales en condiciones |Analisis de PMD (AvoidLiteralsInIfCondition)|
+|Magic Number|Método|org.freeplane.core.util.TextUtils|Lineas: 284,286 y 288|Uso de los valores literales en las condiciones (handle Unicode)|Análisis de PMD en Eclipse (AvoidLiteralsInIfCondition)|
+|Magic Numbre|Método|org.freeplane.plugin.script.ScriptEditor.java|Linea: 13|Uso de valores literales directamente en el código. Presenta una baja cohesión |InCode |
 
 
 
@@ -100,12 +97,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |C1|C2|C3|C4|C5|C6|
 |-|-|-|-|-|-|
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
+|Feature Envy |Método|org.freeplane.view.swing.features.time.mindmapmode.nodelist.NodeListWithReplacement.getNodeHoldersAt(int row)|Método completo |Alto acoplamiento y uso intensivo de datos externos|InCode + inspección manual|
 
 
 
