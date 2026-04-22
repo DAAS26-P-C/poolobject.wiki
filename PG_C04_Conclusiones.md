@@ -22,7 +22,7 @@ Si, las métricas son una herramienta útil para localizar posibles defectos de 
 
 
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.
+No, no todos los defectos pueden detectarse mediante métricas. En nuestra práctica, se ha dado el caso en el que el defecto de complejidad innecesaria (Speculative Generality), ha requerido un análisis manual. No ha sido posible realizar el análisis de esta medida a través de herramientas como PMD o InCode.
 
 ## 
 
@@ -30,7 +30,29 @@ Analizar la experiencia de identificación de defectos mediante herammientas y l
 
 
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.
+Fortalezas:
+
+
+
+\-	Permite identificar los defectos de diseño complejos como Data Class, Data Clumps y Feature Envy 
+
+\-	Proporciona información detallada sobre el origen del defecto y su impacto
+
+\-	Facilita la navegación entre clases y métodos relacionados
+
+
+
+Debilidades:
+
+
+
+\-	No detecta todos los tipos de defectos
+
+\-	Puede generar falsos positivos en algún caso
+
+\-	Cuesta interpretar correctamente los resultados
+
+
 
 
 
@@ -40,5 +62,25 @@ Analizar la experiencia de identificación de defectos mediante herammientas y l
 
 
 
-Analizar los datos en común
+Fortalezas:
+
+
+
+\-	Detecta muchos problemas sintácticos y de buenas prácticas como Magic Number (uso de literales) y analiza todas las reglas.
+
+\-	Es fácil de integrar en el entorno de desarrollo (Eclipse)
+
+\-	Permite analizar grandes cantidades de código 
+
+
+
+Debilidades:
+
+
+
+\-	Puede generar muchos avisos poco relevantes si no se filtra adecuadamente
+
+\-	No tiene en cuenta el contexto del código.
+
+
 
